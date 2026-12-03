@@ -1,0 +1,34 @@
+Column(
+    // Widgets hijos que se mostrarán verticalmente.
+    children: <Widget>[
+        Text('Elemento 1'),
+        Text('Elemento 2'),
+        Text('Elemento 3'),
+    ],
+
+    // Alineación de los hijos en el eje principal (vertical).
+    // start, end, center, spaceBetween, spaceAround, spaceEvenly
+    mainAxisAlignment: MainAxisAlignment.start,
+
+    // Determina cuánto espacio ocupa la columna.
+    // max = todo el espacio disponible.
+    // min = solo el necesario.
+    mainAxisSize: MainAxisSize.max,
+
+    // Alineación de los hijos en el eje cruzado (horizontal).
+    // start, end, center, stretch, baseline
+    crossAxisAlignment: CrossAxisAlignment.center,
+
+    // Dirección del texto.
+    // Necesario en algunas alineaciones como start/end.
+    textDirection: TextDirection.ltr,
+
+    // Utilizado únicamente cuando crossAxisAlignment
+    // es CrossAxisAlignment.baseline.
+    textBaseline: TextBaseline.alphabetic,
+
+    // Dirección en la que se organizan los hijos.
+    // down = arriba hacia abajo.
+    // up = abajo hacia arriba.
+    verticalDirection: VerticalDirection.down
+)
