@@ -1,0 +1,231 @@
+////////////////////////////////BASICO////////////////////////////////////
+appBar: AppBar(
+  // Texto principal del AppBar
+  title: const Text("Inicio"),
+
+  // Color de fondo
+  backgroundColor: Colors.blue,
+
+  // Color de los iconos
+  foregroundColor: Colors.white,
+
+  // Sombra inferior
+  elevation: 4,
+
+  // Centrar el título
+  centerTitle: true,
+)
+/////////////////////////////CON ACCIONES///////////////////////////////////////
+
+
+appBar: AppBar(
+  title: const Text("Perfil"),
+
+  backgroundColor: Colors.indigo,
+
+  // Widget mostrado al inicio del AppBar
+  leading: IconButton(
+    icon: const Icon(Icons.arrow_back),
+    onPressed: () {},
+  ),
+
+  // Botones del lado derecho
+  actions: [
+    IconButton(
+      icon: const Icon(Icons.search),
+      onPressed: () {},
+    ),
+    IconButton(
+      icon: const Icon(Icons.notifications),
+      onPressed: () {},
+    ),
+  ],
+),
+
+
+/////////////////////////BORDES redondeados///////////////////////////////////////////
+
+appBar: AppBar(
+  title: const Text("Dashboard"),
+
+  backgroundColor: Colors.deepPurple,
+
+  centerTitle: true,
+
+  elevation: 0,
+
+  shape: const RoundedRectangleBorder(
+    borderRadius: BorderRadius.vertical(
+      bottom: Radius.circular(25),
+    ),
+  ),
+),
+
+
+
+/////////////////////////TRANSPARENTE///////////////////////////////////////////
+appBar: AppBar(
+  title: const Text("Bienvenido"),
+
+  backgroundColor: Colors.transparent,
+
+  elevation: 0,
+
+  // Mantiene los iconos visibles
+  foregroundColor: Colors.white,
+),
+
+////////////////////////////DEGRADADO////////////////////////////////////////
+appBar: AppBar(
+  title: const Text("App Gradiente"),
+
+  flexibleSpace: Container(
+    decoration: const BoxDecoration(
+      gradient: LinearGradient(
+        colors: [
+          Colors.deepPurple,
+          Colors.blue,
+        ],
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+      ),
+    ),
+  ),
+),
+
+
+///////////////////////////////CON IMAGEN IZQUIERDA/////////////////////////////////////appBar: AppBar(
+appBar: AppBar(
+  elevation: 0,
+
+  backgroundColor: Colors.white,
+
+  foregroundColor: Colors.black,
+
+  title: const Text(
+    "Mi Perfil",
+    style: TextStyle(
+      fontWeight: FontWeight.bold,
+    ),
+  ),
+
+  actions: [
+    Padding(
+      padding: EdgeInsets.only(right: 12),
+      child: CircleAvatar(
+        backgroundImage: NetworkImage(
+          "https://i.pravatar.cc/150",
+        ),
+      ),
+    ),
+  ],
+),
+
+/////////////////////////////////CON BUSCADOR////////////////////////////////////////
+appBar: AppBar(
+  title: Container(
+    height: 42,
+
+    decoration: BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(30),
+    ),
+
+    child: const TextField(
+      decoration: InputDecoration(
+        hintText: "Buscar...",
+
+        prefixIcon: Icon(Icons.search),
+
+        border: InputBorder.none,
+      ),
+    ),
+  ),
+
+  backgroundColor: Colors.blue,
+),
+
+////////////////MODERNO ICONO TITULO, DOS ACCIONES DERECHA///////////////////////////
+appBar: AppBar(
+        toolbarHeight: 80,
+
+        backgroundColor: const Color(0xFF0F172A),
+
+        elevation: 0,
+
+        title: Row(
+          children: [
+            Container(
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                color: Colors.blue,
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: const Icon(
+                Icons.business,
+                color: Colors.white,
+              ),
+            ),
+
+            const SizedBox(width: 12),
+
+            const Column(
+              crossAxisAlignment:
+                  CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  'Sistema ERP',
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                Text(
+                  'Administración General',
+                  style: TextStyle(
+                    fontSize: 12,
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings,color:  Colors.white,),
+            onPressed: () {},
+          ),
+          IconButton(
+            icon: const Icon(Icons.person,color:  Colors.white,),
+            onPressed: () {},
+          ),
+        ],
+      ),
+
+
+      //////////////////////////CON BUSCADOR/////////////////////////////
+      appBar: AppBar(
+  title: Container(
+    height: 42,
+
+    decoration: BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(30),
+    ),
+
+    child: const TextField(
+      decoration: InputDecoration(
+        hintText: "Buscar...",
+
+        prefixIcon: Icon(Icons.search),
+
+        border: InputBorder.none,
+      ),
+    ),
+  ),
+
+  backgroundColor: Colors.blue,
+),

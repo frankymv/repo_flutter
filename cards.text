@@ -77,7 +77,6 @@ child: Container(
                 ),
                 ),
             ),
-
             const SizedBox(height: 10),
 
             // Título
